@@ -1,8 +1,13 @@
 # Flex DFe Coletor: releases e guias
 
 Este repositório é o canal público do **Flex DFe Coletor**, o programa que leva ao Acervo de XML do Flex DFe os XML
-que o ERP grava nas pastas de uma máquina Windows. Aqui ficam o setup assinado, o manifesto da atualização automática
-e os guias do cliente. O código do Coletor não fica aqui.
+que o ERP grava nas pastas de uma máquina Windows. Aqui ficam o setup, o manifesto da atualização automática e os
+guias do cliente. O código do Coletor não fica aqui.
+
+**A versão 1.0.0 saiu sem a assinatura de código e sem o manifesto.** O Windows mostra "Editor desconhecido" no
+setup, e a atualização automática não a instala: ela se instala à mão. O guia do Coletor, na seção "Enquanto as
+versões saírem sem assinatura", diz como conferir o setup pelo SHA-256. A primeira versão assinada pela DESYSCOM
+SISTEMAS INTELIGENTES LTDA traz o manifesto de volta e chega sozinha a quem tem a 1.0.0.
 
 ## Baixe o Coletor
 
